@@ -121,9 +121,9 @@
 
 >  [!TIP]
 >
->  ### This repository is part of the flagship ecosystem:
+>  ### This repo is part of the flagship ecosystem's core repository.:
 >
-> ## 🧠 [AI & Machine Learning  - Main Hub](https://github.com/Mindful-AI-Research/1-AI_Machine-Learning_Hub)
+> ### 🔗 **[AI & Machine Learning  - Main Hub](https://github.com/Mindful-AI-Research/1-AI_Machine-Learning_Hub)**
 >
 >  #
 > 
